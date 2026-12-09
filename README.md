@@ -4,8 +4,8 @@ Sou estudante de desenvolvimento de software e gosto de aprender construindo pro
 
 ## Tecnologias que estou praticando
 
-- Python e FastAPI
-- PostgreSQL e SQL
+- Python django e FastAPI
+- PostgreSQL, mysql e SQL
 - JavaScript, HTML e CSS
 - Git e GitHub
 
