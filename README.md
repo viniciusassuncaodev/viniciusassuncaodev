@@ -5,6 +5,7 @@ Estudante de **Análise e Desenvolvimento de Sistemas (ADS)**, com foco em desen
 Desenvolvo aplicações que conectam regras de negócio, interfaces e persistência de dados. Atualmente, trabalho em projetos full stack voltados a necessidades reais, como gestão de farmácias e agendamentos de barbearia.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcus-vinicius-assun%C3%A7%C3%A3o-bomfim-b25b163a9/)
+[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:viniciosassuncao6@gmail.com)
 [![Repositórios](https://img.shields.io/badge/Repositórios-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/viniciusassuncaodev?tab=repositories)
 
 ## Tecnologias e ferramentas
