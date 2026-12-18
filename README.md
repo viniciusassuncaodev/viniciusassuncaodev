@@ -21,7 +21,7 @@ Desenvolvo aplicações que conectam regras de negócio, interfaces e persistên
 ![PostgreSQL, SQLite e MySQL](https://skillicons.dev/icons?i=postgres,sqlite,mysql&theme=dark)
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-243B64?style=flat-square&logoColor=white)
 
-`SQL` · `PostgreSQL` · `SQLite` · `MySQL` · `SQL Server`
+`PostgreSQL` · `SQLite` · `MySQL` · `SQL Server`
 
 **Front-End**
 
