@@ -81,7 +81,7 @@ Aplicativo desktop com autenticação, cadastro de pendências, responsáveis e 
 
 ![Gráfico de contribuições](https://github-readme-activity-graph.vercel.app/graph?username=viniciusassuncaodev&bg_color=070e1c&color=64beff&line=187aff&point=ffffff&hide_border=true)
 
-<!-- snake -->
+![Animação das contribuições](snake.svg)
 
 <details>
 <summary>Sequência de contribuições</summary>
